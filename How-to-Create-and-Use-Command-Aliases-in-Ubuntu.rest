@@ -1,0 +1,84 @@
+How to Create and Use Command Aliases in Ubuntu
+===============================================
+
+This tutorial covers creating temporary and permanent aliases, removal, and usage tips in Ubuntu. It fills a common gap not deeply covered in beginner documentation.
+
+Ubuntu’s terminal can be customized to boost your productivity with **command aliases**. Aliases let you create shortcuts for long or frequently used commands, saving time and effort.
+
+What is an Alias?
+-----------------
+
+An alias is a custom shortcut that represents a longer command. Instead of typing the full command every time, you just type the alias.
+
+For example::
+
+  alias ll="ls -l"
+
+Now typing ``ll`` will execute ``ls -l`` to list files in detailed format.
+
+How to Create Aliases Temporarily
+---------------------------------
+
+You can create an alias directly in the terminal for your current session::
+
+  alias gs="git status"
+
+Now typing ``gs`` will run ``git status``.
+
+**Note:** This alias will disappear once you close the terminal.
+
+How to Make Aliases Permanent
+-----------------------------
+
+To keep aliases across terminal sessions:
+
+1. Open your ``.bashrc`` file (for Bash shell users):
+
+   .. code-block:: bash
+
+      nano ~/.bashrc
+
+2. Add your aliases at the bottom of the file. For example::
+
+      alias ll="ls -l"
+      alias gs="git status"
+      alias update="sudo apt update && sudo apt upgrade"
+
+3. Save and exit (``Ctrl+X``, then ``Y``, then ``Enter``).
+
+4. Reload the ``.bashrc`` file to apply changes immediately::
+
+   source ~/.bashrc
+
+Tips for Using Aliases
+----------------------
+
+- Use easy-to-remember shortcuts.
+- Avoid overwriting existing commands unless you intend to.
+- Group related aliases with comments in ``.bashrc`` for clarity.
+
+Example::
+
+  # File management aliases
+  alias ll="ls -l"
+  alias la="ls -a"
+
+  # Git shortcuts
+  alias gs="git status"
+  alias gc="git commit"
+
+How to Remove an Alias
+----------------------
+
+To remove an alias in the current session::
+
+  unalias ll
+
+To remove permanently, delete or comment out the alias line in your ``.bashrc`` and reload it.
+
+Conclusion
+----------
+
+Aliases are a powerful yet simple way to speed up your command line work in Ubuntu. Creating personalized shortcuts can reduce repetitive typing and streamline your workflow.
+
+Try creating a few aliases today to make your terminal experience more efficient!
