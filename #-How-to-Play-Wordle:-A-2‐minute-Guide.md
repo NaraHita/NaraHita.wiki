@@ -45,48 +45,32 @@ Correctly guess the secret five-letter word within six attempts.
 Let's walk through an example where the secret word is **"FETCH"**.
 
 1. **First Guess: HEART**
-   <paragraph align='center'>
+  
+   `E` is now in the correct position (Green Heart).
+   `H` and `T` are in the word but in the wrong position (Yellow Circle).
+   `A` and `R` are not in the word (Red Square).
 
-   <box class="unused"> H </box><box class="unused"> E </box><box class="unused"> A </box><box class="unused"> R </box><box class="unused"> T </box>
-
-   `E` is now in the correct position (Green).
-   `H` and `T` are in the word but in the wrong position (Yellow).
-   `A` and `R` are not in the word (Grey).
-
-   <box class="found"> H </box><box class="correct"> E </box><box class="wrong"> A </box><box class="wrong"> R </box><box class="found"> T </box>
-   </paragraph>
+   H🟡 E💚 A🟥 R🟥 T🟡 
 
 2. **Second Guess: SPOIL**  
-   <paragraph align="center">
 
-   <box class="unused"> S </box><box class="unused"> P </box><box class="unused"> O </box><box class="unused"> I </box><box class="unused"> L </box>
+   `L` and `I` are in the word but in the wrong position (Yellow Circle).
+   `S` , `P` and `O` are not in the word (Red Square).
 
-   `L` and `I` are in the word but in the wrong position (Yellow).
-   `S` , `P` and `O` are not in the word (Grey).
-
-   <box class="wrong"> S </box><v class="wrong"> P </v><box class="wrong"> O </box><box class="found"> I </box><box class="found"> L </box>
-   </paragraph>
+   S🟥 P🟥 O🟥 I🟡 L🟡
 
 3. **Third Guess: BEGEM**
-   <paragraph align="center">
 
-   <box class="unused"> B </box><box class="unused"> E </box><box class="unused"> G </box><box class="unused"> E </box><box class="unused"> M </box>
+   `G` is now in the correct position (Green Heart).
+   `B`, `E` and `M` are not in the word (Red Square).
 
-   `G` is now in the correct position (Green).
-   `B`, `E` and `M` are not in the word (Grey).
-
-   <box class="wrong"> B </box><box class="wrong"> E </box><box class="correct"> G </box><box class="wrong"> E </box><box class="wrong"> M </box>
-   </paragraph>
+   B🟥 E🟥 G💚 E🟥 M🟥 
 
 4. **Fourth Guess: LIGHT**
-   <paragraph align="center">
-
-   <box class="unused"> L </box><box class="unused"> I </box><box class="unused"> G </box><box class="unused"> H </box><box class="unused"> T </box>
-
+   
    All letters are correct and in the right position (Green). **_You've won!_**
 
-   <box class="correct"> L </box><box class="correct"> I </box><box class="correct"> G </box><box class="correct"> H </box><box class="correct"> T </box>
-   </paragraph>
+   L💚 I💚 G💚 H💚 T💚
 
 ---
 
