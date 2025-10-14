@@ -68,7 +68,7 @@ Let's walk through an example where the secret word is **"FETCH"**.
 
 4. **Fourth Guess: LIGHT**
    
-   All letters are correct and in the right position (Green). **_You've won!_**
+   All letters are correct and in the right position (Green Heart). **_You've won!_**
 
    L💚 I💚 G💚 H💚 T💚
 
